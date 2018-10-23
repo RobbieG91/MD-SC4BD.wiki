@@ -42,7 +42,7 @@ Time vs Number of Nodes|Cost vs Number of Nodes
 -----------------------|-----------------------
 ![plot1](https://i.imgur.com/m86HMji.jpg)|![plot2](https://i.imgur.com/uEYeLCH.jpg)
 
-Our benchmark led us to believe that 9 nodes is the optimal solution for the data analysis. If you were to look at the plot on the left, you might think '*wouldn't 8 nodes still manage to work under 30 minutes?*', and we thought the same thing. However, when using only 8 nodes, the analysis wouldn't complete as there were cases of memory overload on certain cores.
+Our benchmark led us to believe that 9 nodes is the optimal solution for the data analysis. If you were to look at the plot on the left, you might think *wouldn't 8 nodes still manage to work under 30 minutes?*, and we thought the same thing. However, when using only 8 nodes, the analysis wouldn't complete as there were cases of memory overload on certain cores.
 
 This benchmark also gives insight into the effects of scaling the number of nodes, you can see that increasing the number of nodes has a big effect at lower number of nodes used, but has a decreasingly small effect when past a certain number of nodes.
 
@@ -102,8 +102,8 @@ There are quite some other options that we did not try. One, for example, would 
 In conclusion,  the minimum number of 9 nodes was required to run the application under 30 minutes with minimum cost of 2.1 $. Also, if we are to run the application with 20 nodes, then the optimized configuration would be 7 executors per node, each having 5 cores, and 6800 Mb of memory. 
 
 ------------
-### Graphs
-In this section we will display all graphs from the various benchmarks that have been done for this lab.
+### Appendix
+In this section we will display all graphs from the various benchmarks that have been done for this lab. The first set of benchmarks are about cluster optimization based on the number of nodes.
 
 ### Benchmark 1
 #### 9 Nodes
@@ -165,9 +165,9 @@ CPU|Memory
 
 ### Benchmark 2
 
-All with 20 nodes, cluster optimization benchmark
+The second set of benchmarks are done with the 20-nodes setup. Our optimizations here are based on different configurations, using the three parameters: number of executors, number of cores and memory.
 
-#### setup 1 94_7_9
+#### setup 1: 94 executors, 7 cores and 9000 MB.
 
 CPU|Memory
 :-------:|:-------:
@@ -175,7 +175,7 @@ CPU|Memory
 **Load**|**Network**
 ![Load1](https://i.imgur.com/Zc1sHza.png)|![Network1](https://i.imgur.com/AEqYfzN.png)
 
-#### setup 2 110_6_7900
+#### setup 2: 110 executors, 6 cores and 7900 MB.
 
 CPU|Memory
 :-------:|:-------:
@@ -183,7 +183,7 @@ CPU|Memory
 **Load**|**Network**
 ![Load2](https://i.imgur.com/1YyiwVU.png)|![Network2](https://i.imgur.com/W6QnrYf.png)
 
-#### setup 3 132-5-6800
+#### setup 3: 132 executors, 5 cores and 6800 MB.
 
 CPU|Memory
 :-------:|:-------:
@@ -191,7 +191,7 @@ CPU|Memory
 **Load**|**Network**
 ![Load3](https://i.imgur.com/rp11sh4.png)|![Network3](https://i.imgur.com/YwtNtMU.png)
 
-#### setup 4 165-4-5290
+#### setup 4: 165 executors, 4 cores and 5290 MB.
 
 CPU|Memory
 :-------:|:-------:
@@ -199,7 +199,7 @@ CPU|Memory
 **Load**|**Network**
 ![Load4](https://i.imgur.com/edwyCsG.png)|![Network4](https://i.imgur.com/AZ9khrO.png)
 
-#### setup 5 220-3-380
+#### setup 5: 220 executors, 3 cores and 3800 MB.
 
 CPU|Memory
 :-------:|:-------:
