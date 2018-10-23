@@ -13,7 +13,7 @@ The goal of the lab was to scale a previously-made application to analyze the en
 
 In order to achieve the goal of this lab, a script has been written in [Scala](https://www.scala-lang.org/), which is executed through [Apache’s Spark](https://spark.apache.org/), which is run through several Amazon’s AWS clusters, making use of 9 to 20 nodes at a time. The main goal is to create a functioning application that processes the entire dataset in under 30 minutes, when this is achieved the next goal is to optimize the application to be as cheap as possible, while it still processes everything in under 30 minutes. 
 
-For those interested: the Scala script that we used can be found at the bottom of this page. We'd first like to go through the resources used, our initial results and our final results based improvements that we found out about on-the-go.
+For those interested: All benchmark graphs and the Scala script that we used can be found in the Appendix at the bottom of this page. We'd first like to go through the resources used, our initial results and our further optimizations based on improvements that we found out about on-the-go.
 
 ---------------------------
 ### Resources used
