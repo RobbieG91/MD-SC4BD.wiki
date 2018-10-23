@@ -105,13 +105,14 @@ In conclusion,  the minimum number of 9 nodes was required to run the applicatio
 ### Graphs
 In this section we will display all graphs from the various benchmarks that have been done for this lab.
 
+###Benchmark 1
 #### 9 Nodes
 
 CPU|Memory
 :-------:|:-------:
-![CPU9]()|![Memory9]()
+![CPU9](https://i.imgur.com/L1QlUaW.png)|![Memory9](https://i.imgur.com/rkuswBB.png)
 **Load**|**Network**
-![Load9]()|![Network9]()
+![Load9](https://i.imgur.com/WXCADqE.png)|![Network9](https://i.imgur.com/0hevcuN.png)
 
 #### 12 Nodes
 
@@ -161,6 +162,8 @@ CPU|Memory
 **Load**|**Network**
 ![Load20](https://i.imgur.com/fcuwIwg.png)|![Network20](https://i.imgur.com/1jI0QYN.png)
 
+------------
+###Benchmark 2
 
 
 ------------
