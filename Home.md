@@ -105,7 +105,7 @@ In conclusion,  the minimum number of 9 nodes was required to run the applicatio
 ### Graphs
 In this section we will display all graphs from the various benchmarks that have been done for this lab.
 
-###Benchmark 1
+### Benchmark 1
 #### 9 Nodes
 
 CPU|Memory
@@ -162,9 +162,50 @@ CPU|Memory
 **Load**|**Network**
 ![Load20](https://i.imgur.com/fcuwIwg.png)|![Network20](https://i.imgur.com/1jI0QYN.png)
 
-------------
-###Benchmark 2
 
+### Benchmark 2
+
+All with 20 nodes, cluster optimization benchmark
+
+#### setup 1 94_7_9
+
+CPU|Memory
+:-------:|:-------:
+![CPU1](https://i.imgur.com/8yOeKoo.png)|![Memory1](https://i.imgur.com/HppFoHU.png)
+**Load**|**Network**
+![Load1](https://i.imgur.com/Zc1sHza.png)|![Network1](https://i.imgur.com/AEqYfzN.png)
+
+#### setup 2 110_6_7900
+
+CPU|Memory
+:-------:|:-------:
+![CPU2](https://i.imgur.com/B64hv5k.png)|![Memory2](https://i.imgur.com/v4YGqeE.png)
+**Load**|**Network**
+![Load2](https://i.imgur.com/1YyiwVU.png)|![Network2](https://i.imgur.com/W6QnrYf.png)
+
+#### setup 3 132-5-6800
+
+CPU|Memory
+:-------:|:-------:
+![CPU3](https://i.imgur.com/D9d0RSA.png)|![Memory3](https://i.imgur.com/08wIPAn.png)
+**Load**|**Network**
+![Load3](https://i.imgur.com/rp11sh4.png)|![Network3](https://i.imgur.com/YwtNtMU.png)
+
+#### setup 4 165-4-5290
+
+CPU|Memory
+:-------:|:-------:
+![CPU4](https://i.imgur.com/C257DWj.png)|![Memory4](https://i.imgur.com/tuSs8QR.png)
+**Load**|**Network**
+![Load4](https://i.imgur.com/edwyCsG.png)|![Network4](https://i.imgur.com/AZ9khrO.png)
+
+#### setup 5 220-3-380
+
+CPU|Memory
+:-------:|:-------:
+![CPU5](https://i.imgur.com/oZ4lO4I.png)|![Memory5](https://i.imgur.com/U4mYWsG.png)
+**Load**|**Network**
+![Load5](https://i.imgur.com/n6MN0PM.png)|![Network5](https://i.imgur.com/t8oHQ67.png)
 
 ------------
 ### Code
