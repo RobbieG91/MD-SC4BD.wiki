@@ -62,7 +62,7 @@ By monitoring “Cluster Node Metric” on the Yarn interface, we observed that 
 So, we searched for documents on how AWS allocates memory and cores. Unfortunately, we could not find an explanation. Therefore, we tried to manually allocate memory, number of cores and executors for our spark application. The implementation is quite straight forward: when creating the steps, on spark-submit field, we specify the number of executors (x), number of cores (y), and memory (z), as follows: 
 
 |--class <CLASS_NAME> --master yarn --num-executors x --executor-cores y --executor-memory z|
-|---|
+|:---|
 
 In order to determine x, y and z, five essentially important considerations need to be taken into account before calculating x, y and z. These considerations stem from three sources; [spoddotur](https://spoddutur.github.io/spark-notes/distribution_of_executors_cores_and_memory_for_spark_application.html), [Richa Kandelwal](https://www.richakhandelwal.com/tuning-your-spark-jobs/) and [Omid Vahdaty](https://medium.com/@omidvd/how-to-work-with-maximize-resource-allocation-and-spark-dynamic-allocation-aws-emr-spark-68a18a7c1f33):
 1. As the spark application is using YARN as its cluster manager, some background processes are running, such as NameNode, Secondary NameNode, DataNode, JobTracker and TaskTracker. Therefore, it is essential to allocate 1 core per node to these processes. 
