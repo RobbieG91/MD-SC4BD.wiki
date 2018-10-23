@@ -166,45 +166,42 @@ CPU|Memory
 ------------
 ### Code
 
-package RDDimplementation
+	package RDDimplementation
 
-import org.apache.spark.SparkContext
-import org.apache.spark.SparkContext._
-import org.apache.spark.SparkConf
-import org.apache.spark.sql.types._
-import org.apache.spark.sql._
-import org.apache.log4j.{Level, Logger}
+	import org.apache.spark.SparkContext
+	import org.apache.spark.SparkContext._
+	import org.apache.spark.SparkConf
+	import org.apache.spark.sql.types._
+	import org.apache.spark.sql._
+	import org.apache.log4j.{Level, Logger}
 
 
-object RddImplement{
+	object RddImplement{
 
- def main(args: Array[String]) {
+ 		def main(args: Array[String]) {
     
-	Logger.getLogger("org.apache.spark").setLevel(Level.WARN)
-	Logger.getLogger("org").setLevel(Level.FATAL)
-    
-	//val spark = SparkSession.builder.appName("RDDImplementation").getOrCreate()
-    
-	val conf = new SparkConf().setAppName("RddImplement")
-	val sc = new SparkContext(conf) // If you need SparkContext object
-    
-	//import spark.implicits._
+			Logger.getLogger("org.apache.spark").setLevel(Level.WARN)
+			Logger.getLogger("org").setLevel(Level.FATAL)
+      
+			val conf = new SparkConf().setAppName("RddImplement")
+			val sc = new SparkContext(conf) // If you need SparkContext object
 	
-	val raw_data = sc.textFile("s3n://gdelt-open-data/v2/gkg/2015021*.gkg.csv").filter(_.split("\\\t").length>23)
+			val raw_data = sc.textFile("s3n://gdelt-open-data/v2/gkg/2015021*.gkg.csv").filter(_.split("\\\t").length>23)
 	
-	val splitRDD = raw_data.map(_.split("\\\t",-1))
-	val DateTopic = splitRDD.map(a => (a(1), a(23)))
-	val rdd = DateTopic.map(a => (s"${a._1.slice(0,4)}-${a._1.slice(4,6)}-${a._1.slice(6,8)}", a._2))
-	//finalrdd.take(10).foreach(println)
-	val grouped = rdd.groupByKey()
-	val topics = grouped.map(x => (x._1, x._2.map(_.split(';'))))
-	val topicsFiltered = topics.map(x => (x._1, x._2.flatMap(_.map(_.split(",")(0)))))
-	val mapped = topicsFiltered.map(x => (x._1, x._2.map(word => (word, 1))))
-	val reduced = mapped.map(x => (x._1, x._2.groupBy(_._1).mapValues(_.map(_._2).sum ).toList))
-	val sorted = reduced.map(x => (x._1, x._2.filterNot(_._1 == "").filterNot(_._1.contains("ParentCategory")).sortBy(- _._2).take(10)))
-	sorted.foreach(println)
-	sorted.saveAsTextFile("s3://prayer14/results")
-    sc.stop
-  }
+			val splitRDD = raw_data.map(_.split("\\\t",-1))
+			val DateTopic = splitRDD.map(a => (a(1), a(23)))
+			val rdd = DateTopic.map(a => (s"${a._1.slice(0,4)}-${a._1.slice(4,6)}-${a._1.slice(6,8)}", a._2))
 
-}
+			val grouped = rdd.groupByKey()
+			val topics = grouped.map(x => (x._1, x._2.map(_.split(';'))))
+			val topicsFiltered = topics.map(x => (x._1, x._2.flatMap(_.map(_.split(",")(0)))))
+			val mapped = topicsFiltered.map(x => (x._1, x._2.map(word => (word, 1))))
+			val reduced = mapped.map(x => (x._1, x._2.groupBy(_._1).mapValues(_.map(_._2).sum ).toList))
+			val sorted = reduced.map(x => (x._1, x._2.filterNot(_._1 == "").filterNot(_._1.contains("ParentCategory")).sortBy(- _._2).take(10)))
+
+			sorted.foreach(println)
+			sorted.saveAsTextFile("s3://prayer14/results")
+    		sc.stop
+  		}
+
+	}
