@@ -105,6 +105,64 @@ In conclusion,  the minimum number of 9 nodes was required to run the applicatio
 
 ------------
 ### Graphs
+In this section we will display all graphs from the various benchmarks that have been done for this lab.
+
+9 Nodes
+
+CPU|Memory
+-------|-------
+![CPU9]()|![Memory9]()
+Load|Network
+![Load9]()|![Network9]()
+
+12 Nodes
+
+CPU|Memory
+-------|-------
+![CPU12](https://i.imgur.com/gLnfRmg.png)|![Memory12](https://i.imgur.com/4crCAtJ.png)
+Load|Network
+![Load12](https://i.imgur.com/FnzFPAJ.png)|![Network12](https://i.imgur.com/TQLvFL6.png)
+
+15 Nodes
+
+CPU|Memory
+-------|-------
+![CPU15](https://i.imgur.com/QXIF90P.png)|![Memory15](https://i.imgur.com/BJgeNUW.png)
+Load|Network
+![Load15](https://i.imgur.com/dZ3hjnG.png)|![Network15](https://i.imgur.com/8W5A5Ls.png)
+
+16 Nodes
+
+CPU|Memory
+-------|-------
+![CPU16](https://i.imgur.com/Mn7hdit.png)|![Memory16](https://i.imgur.com/5lex0eN.png)
+Load|Network
+![Load16](https://i.imgur.com/Uv5QjWq.png)|![Network16](https://i.imgur.com/haTHZha.png)
+
+18 Nodes
+
+CPU|Memory
+-------|-------
+![CPU18](https://i.imgur.com/Fun7TQ7.png)|![Memory18](https://i.imgur.com/Wz8ENGR.png)
+Load|Network
+![Load18](https://i.imgur.com/OUHZFou.png)|![Network18](https://i.imgur.com/VOZBr9X.png)
+
+19 Nodes
+
+CPU|Memory
+-------|-------
+![CPU19](https://i.imgur.com/tf5Hjnz.png)|![Memory19](https://i.imgur.com/lV7gIk1.png)
+Load|Network
+![Load19](https://i.imgur.com/3g7mh37.png)|![Network19](https://i.imgur.com/oPXcmDP.png)
+
+20 Nodes
+
+CPU|Memory
+-------|-------
+![CPU20](https://i.imgur.com/wNFKCg8.png)|![Memory20](https://i.imgur.com/t2S218h.png)
+Load|Network
+![Load20](https://i.imgur.com/fcuwIwg.png)|![Network20](https://i.imgur.com/1jI0QYN.png)
+
 
 
 ------------
